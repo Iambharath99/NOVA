@@ -5,7 +5,7 @@ Below is a true end-to-end, enterprise-grade implementation of NOVA Purchase Ord
 ✅ Oracle DB tables (DDL)
 ✅ Spring Boot + JPA + REST
 ✅ Security (JWT – basic but real)
-✅ Swagger/OpenAPI
+✅ Swagger/OpenAPI 
 ✅ Exception handling
 ✅ Business mapping to NOVA concepts (Supplier, Warehouse, Store, Channels)
 
